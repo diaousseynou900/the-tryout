@@ -1,0 +1,22 @@
+h1{
+    color: chocolate;
+}
+h2{
+    color: chocolate;
+}
+
+*{background-color: darkgray;}
+*{border-radius: 18px;}
+
+img {
+    width: 300px;
+    height: 300px;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+img{
+    display: list-item;
+    margin: 0cm;
+}
